@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings — Presence</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app-shell">
+  <aside class="app-sidebar">
+    <a href="index.html" class="logo"><span class="logo-mark"></span>Presence</a>
+
+    <div class="side-section">
+      <div class="side-label">Main</div>
+      <a href="dashboard.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        Dashboard
+      </a>
+      <a href="report.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l5 5v13H6z"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="15" y2="16"/></svg>
+        Report
+      </a>
+      <a href="ideas.html" class="side-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18h6M10 22h4M12 2a6 6 0 00-4 10.5c.6.6 1 1.4 1 2.5h6c0-1.1.4-1.9 1-2.5A6 6 0 0012 2z"/></svg>
+        Content Ideas
+      </a>
+    </div>
+
+    <div class="side-section">
+      <div class="side-label">Coming Soon</div>
+      <span class="side-link locked">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Content Calendar
+        <span class="lock-badge">Phase 2</span>
+      </span>
+      <span class="side-link locked">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="M7 15l4-6 4 3 5-8"/></svg>
+        Ads &amp; Reporting
+        <span class="lock-badge">Phase 3</span>
+      </span>
+    </div>
+
+    <div class="side-section">
+      <div class="side-label">Account</div>
+      <a href="settings.html" class="side-link active">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.9l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.9-.3 1.7 1.7 0 00-1 1.6V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1-1.6 1.7 1.7 0 00-1.9.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.9 1.7 1.7 0 00-1.6-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.6-1 1.7 1.7 0 00-.3-1.9l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.9.3H9a1.7 1.7 0 001-1.6V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.6 1.7 1.7 0 001.9-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.9V9c.2.6.7 1 1.6 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>
+        Settings
+      </a>
+    </div>
+
+    <div class="side-footer">
+      <span class="avatar"></span>
+      <div>
+        <div class="who">Evan Parker</div>
+        <div class="email">evan.parker@gmail.com</div>
+      </div>
+    </div>
+    <a href="index.html" class="logout-link">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+      Log Out
+    </a>
+  </aside>
+
+  <main class="app-main">
+    <div class="page-head">
+      <h1>Settings</h1>
+    </div>
+
+    <div class="settings-tabs" data-tabs=".settings-panels">
+      <button class="settings-tab active" data-tab="accounts">Connected Accounts</button>
+      <button class="settings-tab" data-tab="profile">Profile</button>
+      <button class="settings-tab" data-tab="notifications">Notifications</button>
+      <button class="settings-tab" data-tab="billing">Billing</button>
+      <button class="settings-tab" data-tab="danger">Danger Zone</button>
+    </div>
+
+    <div class="settings-panels">
+      <!-- CONNECTED ACCOUNTS -->
+      <div class="settings-panel active" data-panel="accounts">
+        <div class="card" style="margin:0;">
+          <div class="account-row">
+            <div style="display:flex; align-items:center; gap:14px;">
+              <div class="platform-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
+              </div>
+              <div>
+                <strong style="font-size:14.5px;">Instagram / Facebook</strong>
+                <div style="font-size:12.5px; color:var(--muted);">@evanparkerstudio · Connected</div>
+              </div>
+            </div>
+            <button class="btn btn-ghost disconnect-btn">Disconnect</button>
+            <p class="disconnect-note" style="display:none; width:100%; font-size:12.5px; color:var(--muted); margin-top:4px;">Disconnecting immediately revokes Presence's access to Instagram / Facebook. Your data already collected will remain unless you delete your account.</p>
+          </div>
+          <div class="account-row">
+            <div style="display:flex; align-items:center; gap:14px;">
+              <div class="platform-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.6"><path d="M4 4l16 16M20 4L4 20"/></svg>
+              </div>
+              <div>
+                <strong style="font-size:14.5px;">X</strong>
+                <div style="font-size:12.5px; color:var(--muted);">Not connected</div>
+              </div>
+            </div>
+            <a href="onboarding-connect.html" class="btn btn-primary">Connect</a>
+          </div>
+          <div class="account-row">
+            <div style="display:flex; align-items:center; gap:14px;">
+              <div class="platform-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="4"/><line x1="8" y1="10" x2="8" y2="16"/></svg>
+              </div>
+              <div>
+                <strong style="font-size:14.5px;">LinkedIn</strong>
+                <div style="font-size:12.5px; color:var(--muted);">Not connected</div>
+              </div>
+            </div>
+            <a href="onboarding-connect.html" class="btn btn-primary">Connect</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROFILE -->
+      <div class="settings-panel" data-panel="profile">
+        <div class="card" style="margin:0; max-width:480px;">
+          <div class="field">
+            <label for="prof-name">Name</label>
+            <input type="text" id="prof-name" value="Evan Parker">
+          </div>
+          <div class="field">
+            <label for="prof-email">Email</label>
+            <input type="email" id="prof-email" value="evan.parker@gmail.com">
+          </div>
+          <button class="btn btn-ghost">Change Password</button>
+        </div>
+      </div>
+
+      <!-- NOTIFICATIONS -->
+      <div class="settings-panel" data-panel="notifications">
+        <div class="card" style="margin:0; max-width:480px;">
+          <div class="toggle-row">
+            <span style="font-size:14.5px;">Email me when my report is ready</span>
+            <div class="toggle on"></div>
+          </div>
+          <div class="toggle-row">
+            <span style="font-size:14.5px;">Email me weekly digests</span>
+            <div class="toggle"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BILLING -->
+      <div class="settings-panel" data-panel="billing">
+        <div class="card" style="margin:0; max-width:480px;">
+          <span class="eyebrow">CURRENT PLAN</span>
+          <h2 style="font-size:20px; margin-top:10px;">Free (Phase 1)</h2>
+          <p style="color:var(--ink-soft); font-size:14px; margin-top:8px;">You're currently on the Free (Phase 1) plan. Billing for later phases will appear here once pricing is announced.</p>
+        </div>
+      </div>
+
+      <!-- DANGER ZONE -->
+      <div class="settings-panel" data-panel="danger">
+        <div class="danger-zone">
+          <strong style="font-size:15px;">Delete Account</strong>
+          <p style="color:var(--ink-soft); font-size:13.5px; margin-top:8px; max-width:440px;">This permanently deletes your Presence account and all associated data. This can't be undone.</p>
+          <button class="btn btn-danger" style="margin-top:16px;" id="delete-account-btn">Delete Account</button>
+          <div id="delete-confirm" style="display:none; align-items:center; gap:12px; margin-top:16px;">
+            <span style="font-size:13px; color:var(--ink-soft);">Are you sure? This can't be undone.</span>
+            <button class="btn btn-danger">Yes, Delete Everything</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
